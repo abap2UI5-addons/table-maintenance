@@ -35,4 +35,4 @@ jobs:
       contents: read
       pages: write
       id-token: write
-    uses: abap2UI5-addons/rap-ext/.github/workflows/addon-pages.yaml@d599eb227a476d120b473ae3b707fe983ab3e441 # ci-v1.1.0
+    uses: abap2UI5-addons/rap-ext/.github/workflows/addon-pages.yaml@d1df7e4eed5e835f7d36857b1b31bfefe30a1598 # ci-v1.2.0

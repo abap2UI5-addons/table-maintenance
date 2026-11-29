@@ -1,4 +1,10 @@
 {
-  "abap2UI5-addons/layout-management": { "branch": "main", "sha": "f6baf2a616d1490edfb24101e844bc708a37919c" },
-  "abap2UI5-addons/popups": { "branch": "main", "sha": "7746a51c5475f225cdaf4a0a43acff80b34b7570" }
+  "abap2UI5-addons/layout-management": {
+    "branch": "main",
+    "sha": "08f236f11563a98ad1666b1dd4a7446509052d71"
+  },
+  "abap2UI5-addons/popups": {
+    "branch": "main",
+    "sha": "cd04fc200e19f5e1896d3a25daef3694c62ee0de"
+  }
 }
