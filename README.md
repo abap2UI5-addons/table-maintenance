@@ -12,6 +12,17 @@
 [![check-abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Ftable-maintenance%2Fbadges%2Fcheck-abap2ui5.json)](https://github.com/abap2UI5-addons/table-maintenance/actions/workflows/ci.yaml)
 [![abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Ftable-maintenance%2Fbadges%2Fabap2ui5.json)](https://github.com/abap2UI5-addons/table-maintenance/actions/workflows/ci.yaml)
 
+> [!WARNING]
+> **Legacy - superseded by [app-system-cockpit](https://github.com/abap2UI5-addons/app-system-cockpit).**
+> table-maintenance is no longer developed. app-system-cockpit combines table-maintenance,
+> se16n and table-content-loader in one app and builds on
+> [ui-toolkit](https://github.com/abap2UI5-addons/ui-toolkit) instead of
+> layout-management, popups and range-filter: `z2ui5_cl_tm_001` here is `z2ui5_cl_asc_app_maint` there, `z2ui5_cl_tm_002` is `z2ui5_cl_asc_app_cluster`. Both can stay installed
+> side by side - see
+> [Switching from table-maintenance, se16n or table-content-loader](https://github.com/abap2UI5-addons/app-system-cockpit#switching-from-table-maintenance-se16n-or-table-content-loader).
+> Saved layouts and variants are not taken over. New installations should use
+> app-system-cockpit.
+
 **Table maintenance in your browser - no Eclipse or SAP GUI installation
 needed.** One generic abap2UI5 app shows the entries of a database table and
 lets you add, edit, copy and delete them, with value helps from check tables,
